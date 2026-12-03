@@ -1,0 +1,9 @@
+2026-12-04T14:20:13.777+05:30 ERROR 1 --- [payment-service] [nio-8082-exec-4] c.d.payment.gateway.GatewayClient        : Charge request rejected by payment gateway for order 93402
+org.springframework.web.client.HttpClientErrorException$Unauthorized: 401 Unauthorized: "{"error":"invalid_api_key","message":"The API key provided has been revoked or has expired."}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:106)
+	at org.springframework.web.client.StatusHandler.lambda$defaultHandler$3(StatusHandler.java:86)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toEntityInternal(DefaultRestClient.java:769)
+	at com.demo.payment.gateway.GatewayClient.charge(GatewayClient.java:58)
+	at com.demo.payment.service.PaymentService.capture(PaymentService.java:91)
+	at com.demo.payment.web.PaymentController.pay(PaymentController.java:40)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)

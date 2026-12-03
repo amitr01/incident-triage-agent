@@ -1,0 +1,7 @@
+{
+  "01_db_pool_timeout.log":        {"service": "order-service",        "category": "DB",    "severity": "P2"},
+  "02_npe_discount.log":           {"service": "cart-service",         "category": "NPE",   "severity": "P3"},
+  "03_kafka_producer_timeout.log": {"service": "notification-service", "category": "Kafka", "severity": "P2"},
+  "04_payment_auth_401.log":       {"service": "payment-service",      "category": "auth",  "severity": "P1"},
+  "05_oom_unstructured.log":       {"service": "billing-service",      "category": "OOM",   "severity": "P1"}
+}

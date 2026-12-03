@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Day 2+
+chroma_db/
+checkpoints.sqlite*
+# Day 3 (Spring Boot)
+demo-service/target/
+demo-service/.mvn/wrapper/maven-wrapper.jar
+.idea/

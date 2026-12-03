@@ -1,0 +1,10 @@
+2026-12-04T11:02:09.481+05:30 ERROR 1 --- [cart-service] [nio-8081-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] threw exception
+java.lang.NullPointerException: Cannot invoke "com.demo.cart.model.Coupon.getPercentOff()" because the return value of "com.demo.cart.model.Cart.getCoupon()" is null
+	at com.demo.cart.service.DiscountService.applyDiscount(DiscountService.java:42)
+	at com.demo.cart.service.CartService.calculateTotal(CartService.java:88)
+	at com.demo.cart.web.CartController.getTotal(CartController.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)

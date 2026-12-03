@@ -1,0 +1,10 @@
+Dec 04 02:14:51 worker-node-3 kubelet[1187]: pod billing-service-7f9c6d-x2k8p container "app" terminated reason=OOMKilled exitCode=137 restartCount=4 (CrashLoopBackOff)
+--- last 12 lines of container output ---
+Exception in thread "invoice-batch-worker-2" java.lang.OutOfMemoryError: Java heap space
+    at java.base/java.util.Arrays.copyOf(Arrays.java:3537)
+    at java.base/java.util.ArrayList.grow(ArrayList.java:237)
+    at java.base/java.util.ArrayList.add(ArrayList.java:484)
+    at com.demo.billing.batch.InvoiceBatchJob.loadAllInvoices(InvoiceBatchJob.java:73)
+    at com.demo.billing.batch.InvoiceBatchJob.run(InvoiceBatchJob.java:41)
+    at java.base/java.lang.Thread.run(Thread.java:1583)
+JVM flags: -Xmx1g ; container memory limit: 1Gi
